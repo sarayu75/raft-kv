@@ -1,0 +1,4 @@
+*.wal
+data.wal
+/bin/
+/data/
